@@ -5,7 +5,7 @@ go 1.26.0
 require github.com/disintegration/imaging v1.6.2
 
 require (
-	github.com/qdrant/go-client v1.20.3
+	github.com/qdrant/go-client v1.20.5
 	github.com/yalue/onnxruntime_go v1.38.0
 )
 
