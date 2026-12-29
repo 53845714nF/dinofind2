@@ -33,19 +33,33 @@ const Privacy: React.FC = () => {
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">5. Legal Basis</h2>
+                <h2 className="text-2xl font-semibold mb-2">5. Contact by Email</h2>
+                <p>If you email us, we process your email address, your message and related metadata to answer your request. We delete them once the request has been dealt with, unless legal retention obligations apply.</p>
+                <p>Our email provider is Proton AG, Route de la Galaise 32, 1228 Plan-les-Ouates, Geneva, Switzerland (Proton Mail). The European Commission has recognised Switzerland as providing an adequate level of data protection (Decision 2000/518/EC, Article 45 GDPR).</p>
+                <p>Proton privacy policy: <a href="https://proton.me/legal/privacy" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">https://proton.me/legal/privacy</a></p>
+            </section>
+
+            <section>
+                <h2 className="text-2xl font-semibold mb-2">6. Legal Basis</h2>
                 <p>The processing of data is based on Article 6(1)(f) GDPR – legitimate interest in providing a functional and secure website.</p>
                 <p>If you voluntarily upload an image, this also constitutes implied consent under Article 6(1)(a) GDPR.</p>
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">6. Data Retention</h2>
+                <h2 className="text-2xl font-semibold mb-2">7. Data Retention</h2>
                 <p>Uploaded images are deleted immediately after processing.</p>
                 <p>Server logs are kept only temporarily for technical and security reasons and are automatically deleted according to the hosting provider’s retention policy.</p>
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">7. Contact</h2>
+                <h2 className="text-2xl font-semibold mb-2">8. Your Rights</h2>
+                <p>Under the GDPR you have the right to access, rectification, erasure, restriction of processing and data portability (Articles 15–18 and 20), and to withdraw any consent at any time with effect for the future (Article 7(3)).</p>
+                <p><strong>You have the right to object, on grounds relating to your particular situation, at any time to processing based on Article 6(1)(f) GDPR (Article 21).</strong></p>
+                <p>You may also lodge a complaint with a data protection supervisory authority (Article 77).</p>
+            </section>
+
+            <section>
+                <h2 className="text-2xl font-semibold mb-2">9. Contact</h2>
                 <p>If you have questions about this Privacy Policy or your data, feel free to contact:</p>
                 <p><strong>Sebastian Feustel</strong></p>
                 <p>📧 <a href="mailto:dinofind@hackwiki.de" className="text-blue-600 underline">dinofind@hackwiki.de</a></p>

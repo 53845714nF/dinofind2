@@ -1,4 +1,4 @@
-import { Linkedin, Github, Mail } from "lucide-react";
+import { Linkedin, Github, Mail, Shield, ShieldCheck, Copyright } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -7,8 +7,18 @@ const Footer = () => {
         <div className="text-center sm:text-left">
           <h2 className="text-base font-semibold mb-4">Legal</h2>
           <ul className="space-y-2">
-            <li><a href="/privacy" className="hover:underline">Privacy Policy</a></li>
-            <li><a href="/datenschutz" className="hover:underline">Datenschutz</a></li>
+            <li>
+              <a href="/privacy" className="inline-flex items-center gap-2 hover:underline">
+                <Shield className="w-4 h-4" aria-hidden="true" />
+                Privacy Policy
+              </a>
+            </li>
+            <li>
+              <a href="/datenschutz" className="inline-flex items-center gap-2 hover:underline">
+                <ShieldCheck className="w-4 h-4" aria-hidden="true" />
+                Datenschutz
+              </a>
+            </li>
           </ul>
         </div>
         <div className="text-center">
@@ -27,7 +37,10 @@ const Footer = () => {
         </div>
         <div className="text-center sm:text-right">
           <h2 className="text-base font-semibold mb-4">Copyright</h2>
-          <p className="text-sm">&copy; 2026 Sebastian Feustel</p>
+          <p className="inline-flex items-center gap-2 text-sm">
+            <Copyright className="w-4 h-4" aria-hidden="true" />
+            2026 Sebastian Feustel
+          </p>
         </div>
       </div>
     </footer>

@@ -7,7 +7,7 @@ const Datenschutz: React.FC = () => {
             <h1 className="text-3xl font-bold">Datenschutzerklärung</h1>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">Präambel</h2>
+                <h2 id="m4158" className="text-2xl font-semibold mb-2">Präambel</h2>
                 <p>Mit der folgenden Datenschutzerklärung möchten wir Sie darüber aufklären, welche Arten Ihrer
                     personenbezogenen Daten
                     (nachfolgend auch kurz als "Daten" bezeichnet) wir zu welchen Zwecken und in welchem Umfang im Rahmen der
@@ -15,7 +15,7 @@ const Datenschutz: React.FC = () => {
                     unserer Applikation verarbeiten.
                 </p>
                 <p>Die verwendeten Begriffe sind nicht geschlechtsspezifisch.</p>
-                <p>Stand: 2. August 2025</p>
+                <p>Stand: 29. Dezember 2026</p>
             </section>
 
             <section>
@@ -26,28 +26,34 @@ const Datenschutz: React.FC = () => {
                     <li><a className="index-link" href="#mOverview">Übersicht der Verarbeitungen</a></li>
                     <li><a className="index-link" href="#m2427">Maßgebliche Rechtsgrundlagen</a></li>
                     <li><a className="index-link" href="#m27">Sicherheitsmaßnahmen</a></li>
+                    <li><a className="index-link" href="#m24">Internationale Datentransfers</a></li>
                     <li><a className="index-link" href="#m12">Allgemeine Informationen zur Datenspeicherung und Löschung</a></li>
+                    <li><a className="index-link" href="#m10">Rechte der betroffenen Personen</a></li>
                     <li><a className="index-link" href="#m225">Bereitstellung des Onlineangebots und Webhosting</a></li>
+                    <li><a className="index-link" href="#mSearch">Bildersuche</a></li>
+                    <li><a className="index-link" href="#m182">Kontakt- und Anfragenverwaltung</a></li>
                     <li><a className="index-link" href="#m15">Änderung und Aktualisierung</a></li>
                     <li><a className="index-link" href="#m42">Begriffsdefinitionen</a></li>
                 </ul>
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">Verantwortlicher</h2>
+                <h2 id="m3" className="text-2xl font-semibold mb-2">Verantwortlicher</h2>
                 <p><strong>Name:</strong> Sebastian Feustel</p>
                 <p><strong>E-Mail-Adresse: </strong><a
                     href="mailto:dinofind@hackwiki.de">dinofind@hackwiki.de</a></p>
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">Übersicht der Verarbeitungen</h2>
+                <h2 id="mOverview" className="text-2xl font-semibold mb-2">Übersicht der Verarbeitungen</h2>
                 <p>Die nachfolgende Übersicht fasst die Arten der verarbeiteten Daten und die Zwecke ihrer Verarbeitung zusammen
                     und
                     verweist auf die betroffenen Personen.</p>
 
                 <h3>Arten der verarbeiteten Daten</h3>
                 <ul className="space-y-1">
+                    <li>Kontaktdaten.</li>
+                    <li>Inhaltsdaten.</li>
                     <li>Nutzungsdaten.</li>
                     <li>Meta-, Kommunikations- und Verfahrensdaten.</li>
                     <li>Protokolldaten.</li>
@@ -56,6 +62,7 @@ const Datenschutz: React.FC = () => {
                 <h3>Kategorien betroffener Personen</h3>
                 <ul className="space-y-1">
                     <li>Nutzer.</li>
+                    <li>Kommunikationspartner.</li>
                 </ul>
 
                 <h3>Zwecke der Verarbeitung</h3>
@@ -63,11 +70,13 @@ const Datenschutz: React.FC = () => {
                     <li>Sicherheitsmaßnahmen.</li>
                     <li>Bereitstellung unseres Onlineangebotes und Nutzerfreundlichkeit.</li>
                     <li>Informationstechnische Infrastruktur.</li>
+                    <li>Durchführung der Bildersuche.</li>
+                    <li>Kommunikation und Beantwortung von Anfragen.</li>
                 </ul>
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">Maßgebliche Rechtsgrundlagen</h2>
+                <h2 id="m2427" className="text-2xl font-semibold mb-2">Maßgebliche Rechtsgrundlagen</h2>
                 <p><strong>Maßgebliche Rechtsgrundlagen nach der DSGVO: </strong>Im Folgenden erhalten Sie eine Übersicht der
                     Rechtsgrundlagen der DSGVO, auf deren Basis wir personenbezogene Daten verarbeiten. Bitte nehmen Sie zur
                     Kenntnis,
@@ -100,7 +109,7 @@ const Datenschutz: React.FC = () => {
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">Sicherheitsmaßnahmen</h2>
+                <h2 id="m27" className="text-2xl font-semibold mb-2">Sicherheitsmaßnahmen</h2>
                 <p>Wir treffen nach Maßgabe der gesetzlichen Vorgaben unter Berücksichtigung des Stands der Technik, der
                     Implementierungskosten und der Art, des Umfangs, der Umstände und der Zwecke der Verarbeitung sowie der
                     unterschiedlichen Eintrittswahrscheinlichkeiten und des Ausmaßes der Bedrohung der Rechte und Freiheiten
@@ -139,7 +148,14 @@ const Datenschutz: React.FC = () => {
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">Allgemeine Informationen zur Datenspeicherung und Löschung</h2>
+                <h2 id="m24" className="text-2xl font-semibold mb-2">Internationale Datentransfers</h2>
+                <p>Unser E-Mail-Anbieter Proton AG hat seinen Sitz in der Schweiz und damit außerhalb der EU und des EWR.
+                    Für die Schweiz besteht ein Angemessenheitsbeschluss der Europäischen Kommission (Entscheidung
+                    2000/518/EG, Art. 45 DSGVO), der ein angemessenes Datenschutzniveau bestätigt.</p>
+            </section>
+
+            <section>
+                <h2 id="m12" className="text-2xl font-semibold mb-2">Allgemeine Informationen zur Datenspeicherung und Löschung</h2>
                 <p>Wir löschen personenbezogene Daten, die wir verarbeiten, gemäß den gesetzlichen Bestimmungen, sobald die
                     zugrundeliegenden Einwilligungen widerrufen werden oder keine weiteren rechtlichen Grundlagen für die
                     Verarbeitung
@@ -203,7 +219,34 @@ const Datenschutz: React.FC = () => {
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">Bereitstellung des Onlineangebots und Webhosting</h2>
+                <h2 id="m10" className="text-2xl font-semibold mb-2">Rechte der betroffenen Personen</h2>
+                <p>Ihnen stehen nach der DSGVO insbesondere folgende Rechte zu:</p>
+                <ul className="space-y-1">
+                    <li><strong>Widerspruchsrecht (Art. 21 DSGVO): Sie haben das Recht, aus Gründen, die sich aus Ihrer
+                        besonderen Situation ergeben, jederzeit gegen die Verarbeitung der Sie betreffenden
+                        personenbezogenen Daten, die aufgrund von Art. 6 Abs. 1 lit. f DSGVO erfolgt, Widerspruch
+                        einzulegen.</strong></li>
+                    <li><strong>Auskunft (Art. 15 DSGVO):</strong> Sie können Auskunft über die zu Ihrer Person
+                        verarbeiteten Daten und eine Kopie dieser Daten verlangen.</li>
+                    <li><strong>Berichtigung (Art. 16 DSGVO):</strong> Sie können die Berichtigung unrichtiger oder die
+                        Vervollständigung unvollständiger Daten verlangen.</li>
+                    <li><strong>Löschung und Einschränkung (Art. 17 und 18 DSGVO):</strong> Sie können nach Maßgabe der
+                        gesetzlichen Vorgaben die Löschung Ihrer Daten oder die Einschränkung der Verarbeitung verlangen.</li>
+                    <li><strong>Datenübertragbarkeit (Art. 20 DSGVO):</strong> Sie können unter den gesetzlichen
+                        Voraussetzungen verlangen, von Ihnen bereitgestellte Daten in einem gängigen, maschinenlesbaren
+                        Format zu erhalten.</li>
+                    <li><strong>Widerruf (Art. 7 Abs. 3 DSGVO):</strong> Erteilte Einwilligungen können Sie jederzeit mit
+                        Wirkung für die Zukunft widerrufen.</li>
+                    <li><strong>Beschwerde (Art. 77 DSGVO):</strong> Sie können sich bei einer
+                        Datenschutzaufsichtsbehörde beschweren, insbesondere in dem Mitgliedstaat Ihres Aufenthaltsorts,
+                        Ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes.</li>
+                </ul>
+                <p>Zur Ausübung Ihrer Rechte genügt eine E-Mail an <a
+                    href="mailto:dinofind@hackwiki.de">dinofind@hackwiki.de</a>.</p>
+            </section>
+
+            <section>
+                <h2 id="m225" className="text-2xl font-semibold mb-2">Bereitstellung des Onlineangebots und Webhosting</h2>
                 <p>Wir verarbeiten die Daten der Nutzer, um ihnen unsere Online-Dienste zur Verfügung stellen zu können.
                     Zu diesem Zweck verarbeiten wir die IP-Adresse des Nutzers, die notwendig ist,
                     um die Inhalte und Funktionen unserer Online-Dienste an den Browser oder das Endgerät der Nutzer zu übermitteln.
@@ -280,7 +323,45 @@ const Datenschutz: React.FC = () => {
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">Änderung und Aktualisierung</h2>
+                <h2 id="mSearch" className="text-2xl font-semibold mb-2">Bildersuche</h2>
+                <p>Wenn Sie ein Bild hochladen, übertragen wir es an unseren Server und speichern es dort vorübergehend. Aus
+                    dem Bild wird ein numerischer Vektor berechnet, mit dem wir in unserer Datenbank nach ähnlichen Bildern
+                    suchen. Das hochgeladene Bild wird nach Abschluss der Verarbeitung gelöscht. Eine Identifizierung
+                    abgebildeter Personen findet nicht statt.</p>
+                <ul className="m-elements space-y-2">
+                    <li><strong>Verarbeitete Datenarten:</strong> Inhaltsdaten (hochgeladenes Bild einschließlich
+                        gegebenenfalls enthaltener Metadaten, Dateiname, gewünschte Ergebnisanzahl); Meta-, Kommunikations- und
+                        Verfahrensdaten (z. B. IP-Adressen, Zeitangaben).</li>
+                    <li><strong>Betroffene Personen:</strong> Nutzer; gegebenenfalls auf den Bildern abgebildete Personen.</li>
+                    <li><strong>Zwecke der Verarbeitung:</strong> Durchführung der Bildersuche.</li>
+                    <li><strong>Rechtsgrundlagen:</strong> Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f) DSGVO).</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 id="m182" className="text-2xl font-semibold mb-2">Kontakt- und Anfragenverwaltung</h2>
+                <p>Wenn Sie uns per E-Mail kontaktieren, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten.</p>
+                <ul className="m-elements space-y-2">
+                    <li><strong>Verarbeitete Datenarten:</strong> Kontaktdaten (z. B. E-Mail-Adresse, Name); Inhaltsdaten
+                        (z. B. Nachrichtentext und Anhänge); Meta-, Kommunikations- und Verfahrensdaten (z. B.
+                        Zeitangaben).</li>
+                    <li><strong>Betroffene Personen:</strong> Kommunikationspartner.</li>
+                    <li><strong>Zwecke der Verarbeitung:</strong> Kommunikation und Beantwortung von Anfragen.</li>
+                    <li><strong>Aufbewahrung und Löschung:</strong> Löschung, sobald die Anfrage erledigt ist und keine
+                        gesetzlichen Aufbewahrungspflichten entgegenstehen.</li>
+                    <li><strong>Rechtsgrundlagen:</strong> Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f) DSGVO).</li>
+                    <li>
+                        <strong>Proton Mail: </strong>Empfang, Versand und Speicherung von E-Mails;<br />
+                        <strong>Dienstanbieter:</strong> Proton AG, Route de la Galaise 32, 1228 Plan-les-Ouates, Genf, Schweiz;<br />
+                        <strong>Website:</strong> <a href="https://proton.me/de/mail" target="_blank" rel="noopener noreferrer">https://proton.me/de/mail</a>;<br />
+                        <strong>Datenschutzerklärung:</strong> <a href="https://proton.me/legal/privacy" target="_blank" rel="noopener noreferrer">https://proton.me/legal/privacy</a>;<br />
+                        <strong>Auftragsverarbeitungsvertrag:</strong> <a href="https://proton.me/legal/dpa" target="_blank" rel="noopener noreferrer">https://proton.me/legal/dpa</a>.
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 id="m15" className="text-2xl font-semibold mb-2">Änderung und Aktualisierung</h2>
                 <p>Wir bitten Sie, sich regelmäßig über den Inhalt unserer Datenschutzerklärung zu informieren. Wir passen die
                     Datenschutzerklärung an, sobald die Änderungen der von uns durchgeführten Datenverarbeitungen dies
                     erforderlich
@@ -298,7 +379,7 @@ const Datenschutz: React.FC = () => {
             </section>
 
             <section>
-                <h2 className="text-2xl font-semibold mb-2">Begriffsdefinitionen</h2>
+                <h2 id="m42" className="text-2xl font-semibold mb-2">Begriffsdefinitionen</h2>
                 <p>In diesem Abschnitt erhalten Sie eine Übersicht über die in dieser Datenschutzerklärung verwendeten
                     Begrifflichkeiten. Soweit die Begrifflichkeiten gesetzlich definiert sind, gelten deren gesetzliche
                     Definitionen.
